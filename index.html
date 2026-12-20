@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#100b18">
+  <meta name="description" content="ماه بنفش؛ پلنر شخصی برای زندگی، یادگیری و رویاها">
+  <title>ماه بنفش 🌙 | Dream Planner</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-moon">☾</div>
+        <div><strong>ماه بنفش</strong><small>Dream Planner</small></div>
+        <button class="icon-btn mobile-close" id="closeSidebar" aria-label="بستن">×</button>
+      </div>
+      <div class="profile-mini">
+        <div class="avatar">🌙</div><div><b>دنیای من</b><small>هر روز، یک قدم به رویا</small></div>
+      </div>
+      <nav id="navigation" class="navigation" aria-label="منوی اصلی"></nav>
+      <div class="sidebar-bottom">
+        <div class="moon-note">«آرام پیش برو؛ حتی ماه هم هر شب کامل نیست.»</div>
+        <button class="nav-link" data-page="settings"><span>⚙️</span> تنظیمات و پشتیبان‌گیری</button>
+      </div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="منو">☰</button>
+        <div><div class="eyebrow" id="todayLabel"></div><h1 id="pageTitle">داشبورد من</h1></div>
+        <div class="top-actions">
+          <button class="icon-btn" id="quickAdd" title="افزودن سریع">＋</button>
+          <button class="luna-chip" id="openLuna"><span class="luna-face">🌙</span><span>لونا</span><i></i></button>
+        </div>
+      </header>
+      <section id="pageContent" class="page-content" aria-live="polite"></section>
+      <footer class="footer">ساخته‌شده با رویا و کمی جادو <span>✦</span> ماه بنفش</footer>
+    </main>
+  </div>
+  <div class="overlay" id="overlay"></div>
+  <section class="luna-panel" id="lunaPanel" aria-label="مربی لونا">
+    <header><div class="luna-avatar">🌙</div><div><b>لونا</b><small>همراه و مربی تو</small></div><button class="icon-btn" id="closeLuna">×</button></header>
+    <div class="luna-welcome"><b>سلام، رویاپرداز من! ✨</b><p>امروز قرار نیست همه‌چیز کامل باشه؛ فقط یک قدم کوچیک برداریم.</p></div>
+    <div class="luna-messages" id="lunaMessages"><div class="bubble luna">من می‌تونم در برنامه‌ریزی، مرور هدف‌ها و ثبت کارهات کمکت کنم. از کجا شروع کنیم؟</div></div>
+    <div class="luna-suggestions"><button data-prompt="برای امروز یک برنامه سبک پیشنهاد بده">برنامه امروز</button><button data-prompt="پیشرفتم را خلاصه کن">گزارش پیشرفت</button></div>
+    <form id="lunaForm" class="chat-form"><input id="lunaInput" placeholder="با لونا حرف بزن..." autocomplete="off"><button>➤</button></form>
+    <small class="privacy-note">نسخه فعلی بدون اتصال API؛ پاسخ‌ها به‌صورت محلی و محدود تولید می‌شوند.</small>
+  </section>
+  <dialog id="modal" class="modal"><form method="dialog"><button class="icon-btn modal-close" aria-label="بستن">×</button></form><div id="modalContent"></div></dialog>
+  <div id="toast" class="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
